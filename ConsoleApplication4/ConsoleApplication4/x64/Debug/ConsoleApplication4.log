@@ -1,0 +1,5 @@
+﻿  Potion.cpp
+C:\Users\darky\Desktop\labb\Potion.cpp(87,45): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  main.cpp
+  Создание кода...
+  ConsoleApplication4.vcxproj -> C:\Users\darky\source\repos\ConsoleApplication4\x64\Debug\ConsoleApplication4.exe
